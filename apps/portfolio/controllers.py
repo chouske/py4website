@@ -88,6 +88,10 @@ def graphics():
 @action.uses("unity.html", auth, T)
 def graphics():
     return locals()
+@action("mining")
+@action.uses("mining.html", auth, T)
+def graphics():
+    return locals()
 @action("unity/cardgame")
 @action.uses("unitycardgame.html", auth, T)
 def graphics():

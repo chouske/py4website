@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Portfolio</title>
+    <style>
+        html, body {
+            margin: 0;
+            padding: 0;
+            width: 100vw;
+            min-height: 100vh;
+            background-image: url("/portfolio/static/media/background.jpg");
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+        }
+
+        #sidebar {
+            position: fixed;
+            width: 250px;
+            min-height: 100vh;
+            background-color: rgba(255, 255, 255, 0.5);
+        }
+
+        #rightbar {
+            margin-left: 250px;
+            min-height: 100vh;
+            background-color: rgba(255, 255, 255, 0.4);
+            font-size: 50px;
+            font-family: system-ui;
+        }
+        #assignments{
+            font-size: 40px;
+            font-weight: 700;
+        }
+    </style>
+</head>
+<body>
+    <div id="sidebar">
+        [[block title]]
+        [[end]]
+        [[block backto]]
+        [[end]]
+        [[block sidebar]]
+        [[end]]
+    </div>
+
+    <div id="rightbar">
+        [[block content]]
+        [[end]]
+        [[block link]]
+        [[end]]
+    </div>
+</body>
+</html>
