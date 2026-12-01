@@ -84,3 +84,11 @@ CREATE TABLE "vue_form_table"(
     "narrative" TEXT
 );
 success!
+timestamp: 2026-11-30T23:44:13.149877
+CREATE TABLE "auth_attempt"(
+    "id" INTEGER PRIMARY KEY AUTOINCREMENT,
+    "key_hash" CHAR(64),
+    "counter" INTEGER,
+    "expires_on" DOUBLE
+);
+success!
