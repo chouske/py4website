@@ -40,6 +40,14 @@ def index():
     message = T("Hello {first_name}").format(**user) if user else T("Hello")
     print("Serving index route")
     return dict()
+@action("electronics")
+@action.uses("electronics.html", auth, T)
+def electronics():
+    return locals()
+@action("electronics/elec0")
+@action.uses("elec0.html", auth, T)
+def electronics():
+    return locals()
 @action("graphics")
 @action.uses("graphics.html", auth, T)
 def graphics():

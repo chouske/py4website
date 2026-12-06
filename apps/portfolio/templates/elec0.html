@@ -1,0 +1,14 @@
+[[extend 'electronics.html']]
+[[block backto]]
+            <a href="[[=URL('graphics')]]">← Back to Main Electronics Page</a>
+[[end]]
+[[block content]]
+I wanted to make a fork with an led on one side, and nothing on the other side. However, the led failed to turn on. I learned that even with small resistance
+the electricity was favoring the empty route. I added a 220 resistor to it(same as the one before the fork) and now it turned on
+Disconnecting that second path made the led much brighter due to current not forking and being lower on each path
+[[end]]
+[[block link]]
+<!--style="margin-left: 40px;"-->
+<div><img src="/portfolio/static/media/elec0.jpg" style="max-width: 25%; height: auto;"></div>
+<div><a href="/portfolio/static/zip/first_sketch.ino" download>Test it</a></div>
+[[end]]
