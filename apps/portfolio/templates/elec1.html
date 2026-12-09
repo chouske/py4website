@@ -1,0 +1,15 @@
+[[extend 'electronics.html']]
+[[block backto]]
+            <a href="[[=URL('electronics')]]">← Back to Main Electronics Page</a>
+[[end]]
+[[block content]]
+This reaction time game tests if you can press the button when the led of the same color as the rgb led is on.
+It plays a different noise based on if you are correct or not, then it pauses for a few seconds, and finally restarts the game with a new color.
+I learned that the button being pressed somehow messed with voltage on the buzzer path, changing it's volume when the button was down, so I made those two paths go to separate grounds
+[[end]]
+[[block link]]
+<!--style="margin-left: 40px;"-->
+<div><img src="/portfolio/static/media/elec1.jpg" style="max-width: 25%; height: auto;"></div>
+<div><img src="/portfolio/static/media/elec2.jpg" style="max-width: 25%; height: auto;"></div>
+<div><a href="/portfolio/static/zip/reaction_time.ino" download>Test it</a></div>
+[[end]]
