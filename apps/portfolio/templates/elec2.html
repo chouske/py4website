@@ -1,0 +1,18 @@
+[[extend 'electronics.html']]
+[[block backto]]
+            <a href="[[=URL('electronics')]]">← Back to Main Electronics Page</a>
+[[end]]
+[[block content]]
+This sleep clock has two functions.
+1) It will brighten a light if your room gets dark enough.
+2) If you press the button, it will tell you the time since the clock first started by using buzzer sounds. 
+However many times the buzzer makes noise for a pitch determines how many of that time unit has passed. The lower pitch indicates ten of seconds while
+the higher pitch indicates ones of seconds. For example, if it has been 23 seconds since the clock was powered, you will hear 2 low pitch sounds and
+then 3 high pitch sounds.
+[[end]]
+[[block link]]
+<!--style="margin-left: 40px;"-->
+<div><img src="/portfolio/static/media/elec3.jpg" style="max-width: 25%; height: auto;"></div>
+<div><img src="/portfolio/static/media/elec4.jpg" style="max-width: 25%; height: auto;"></div>
+<div><a href="/portfolio/static/zip/night_light.ino" download>Test it</a></div>
+[[end]]
