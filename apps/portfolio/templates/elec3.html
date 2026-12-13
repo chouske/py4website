@@ -1,0 +1,22 @@
+[[extend 'electronics.html']]
+[[block backto]]
+            <a href="[[=URL('electronics')]]">← Back to Main Electronics Page</a>
+[[end]]
+[[block content]]
+<p>
+This is a small simulation of a road with a traffic light. The three lower lights represnt a car, with a light being on representing where a car is.
+Only one of those is on at a time, and it changes at intervals. The next light to turn on is the one adjacent to the current light that is on and on the 
+side of the traffic light. When the current light that is on is the one closest to the traffic light, the next light on will be the furthest light away 
+from the traffic light, repeating the process and representing another car going toward the traffic light.
+</p>
+<p>
+The button adjusts the light. With the light on green, the car moves full speed. With the light on yellow, the car moves at half speed. With the light on
+red, the car doesn't move at all. 
+</p>
+[[end]]
+[[block link]]
+<!--style="margin-left: 40px;"-->
+<div><img src="/portfolio/static/media/elec5.jpg" style="max-width: 25%; height: auto;"></div>
+<div><img src="/portfolio/static/media/elec6.jpg" style="max-width: 25%; height: auto;"></div>
+<div><a href="/portfolio/static/zip/traffic_light.ino" download>Test it</a></div>
+[[end]]

@@ -56,6 +56,10 @@ def electronics():
 @action.uses("elec2.html", auth, T)
 def electronics():
     return locals()
+@action("electronics/elec3")
+@action.uses("elec3.html", auth, T)
+def electronics():
+    return locals()
 @action("graphics")
 @action.uses("graphics.html", auth, T)
 def graphics():
